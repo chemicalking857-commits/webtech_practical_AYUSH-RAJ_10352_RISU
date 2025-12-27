@@ -1,0 +1,26 @@
+/* Universal selector */
+* {
+    font-family: Arial, sans-serif;
+}
+
+/* ID selector */
+#main-title {
+    color: darkblue;
+    text-align: center;
+}
+
+/* Class selector */
+.highlight {
+    background-color: yellow;
+    font-weight: bold;
+}
+
+/* Descendant selector */
+div p {
+    color: green;
+}
+
+/* Group selector */
+h2, h3, p {
+    margin: 10px;
+}

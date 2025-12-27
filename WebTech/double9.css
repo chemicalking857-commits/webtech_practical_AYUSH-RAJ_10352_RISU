@@ -1,0 +1,68 @@
+/* Mobile-first base styles */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+header {
+  background: #0077cc;
+  color: white;
+  text-align: center;
+  padding: 1em;
+}
+
+nav {
+  background: #f0f0f0;
+  padding: 1em;
+  text-align: center;
+}
+
+nav a {
+  margin: 0 1em;
+  text-decoration: none;
+  color: #0077cc;
+}
+
+section {
+  padding: 1em;
+}
+
+.container {
+  display: block; /* Mobile view */
+}
+
+.box {
+  background: #e9f7ff;
+  margin: 1em 0;
+  padding: 1em;
+  border: 2px solid #0077cc;
+}
+
+/* Tablet view */
+@media (min-width: 600px) {
+  .container {
+    display: flex;
+    flex-wrap: wrap;
+  }
+
+  .box {
+    flex: 1 1 45%;
+    margin: 1%;
+  }
+}
+
+/* Desktop view */
+@media (min-width: 900px) {
+  .box {
+    flex: 1 1 30%;
+    margin: 1%;
+  }
+}
+
+footer {
+  background: #0077cc;
+  color: white;
+  text-align: center;
+  padding: 1em;
+}

@@ -1,0 +1,58 @@
+/* Header */
+.header {
+  background-color: #0077cc;
+  color: white;
+  text-align: center;
+  padding: 20px;
+}
+
+/* Navigation */
+.nav {
+  background-color: #f0f0f0;
+  padding: 10px;
+  text-align: center;
+}
+
+.nav a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: #0077cc;
+}
+
+/* Content layout */
+.content {
+  display: flex;
+  margin: 20px;
+}
+
+/* Sidebar */
+.sidebar {
+  width: 25%;
+  background-color: #e9f7ff;
+  padding: 15px;
+  border: 2px solid #0077cc;
+}
+
+/* Main section */
+.main {
+  width: 75%;
+  padding: 15px;
+  border: 2px solid #333;
+  margin-left: 10px;
+}
+
+/* Footer */
+.footer {
+  background-color: #0077cc;
+  color: white;
+  text-align: center;
+  padding: 15px;
+  margin-top: 20px;
+}
+
+/* Span highlight */
+.highlight {
+  background-color: yellow;
+  font-weight: bold;
+  color: red;
+}
